@@ -14,7 +14,7 @@
  * Plugin Name:       WP REST Cache - AddOn for OpenWebConcept
  * Plugin URI:        https://www.openwebconcept.nl/
  * Description:       Adds caching of the OpenWebConcept endpoints to the WP REST Cache.
- * Version:           1.4.0
+ * Version:           1.4.1
  * Author:            Acato
  * Author URI:        https://www.acato.nl
  * Text Domain:       wp-rest-cache-addon-for-owc

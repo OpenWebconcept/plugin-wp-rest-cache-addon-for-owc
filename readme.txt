@@ -3,7 +3,7 @@ Contributors: acato, rockfire
 Tags: cache, wp-rest-api, api, rest, rest cache, rest api cache, openwebconcept, owc
 Requires at least: 4.7
 Tested up to: 6.0
-Stable tag: 1.3.1
+Stable tag: 1.4.1
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl.html
 
@@ -26,6 +26,10 @@ or install using Composer:
 
 == Changelog ==
 
+
+= 1.4.1 =
+Release Date: December 14, 2026
+* Changed: Allow `composer/installers` `^1 || ^2`, so projects can update to 2.4.0 (security advisory PKSA-34nn-8jjm-w4x3 for < 2.4.0).
 = 1.4.0 =
 * Add support for OpenAgenda OWC plugin
 

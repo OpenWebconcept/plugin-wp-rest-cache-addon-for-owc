@@ -11,7 +11,7 @@
         }
     ],
     "require": {
-        "composer/installers": "~1.0"
+        "composer/installers": "^1 || ^2"
     },
     "require-dev": {
         "bjornjohansen/wp-pre-commit-hook": "*",
